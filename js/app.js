@@ -1,10 +1,10 @@
 console.log('Formulario');
 
 //primero creamos nuestras funciones para cambiar el color si esta dentro o fuera del input
-//naranja si esta fuera
+//naranja si esta dentro
 function cambiarcolor(elementoInput){
     elementoInput.style.background = 'orange';
-}//verde si esta tocando el elemento input
+}//verde si esta fuera
 function regresarcolor(elementoInput){
     elementoInput.style.background = 'green';
 }
